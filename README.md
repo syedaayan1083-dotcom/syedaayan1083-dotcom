@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=syedaayan1083-dotcom&label=Profile%20views&color=0e75b6&style=flat" alt="syedaayan1083-dotcom" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=syedaayan1083-dotcom" alt="syedaayan1083-dotcom" /></a> </p>
-
 - 🔭 I’m currently working on [healthcare-management-system-ver2](https://github.com/syedaayan1083-dotcom/healthcare-management-system-ver2)
 
 - 🌱 I’m currently learning **Software Engineering**
