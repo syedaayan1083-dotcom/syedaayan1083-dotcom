@@ -1,34 +1,135 @@
-<h1 align="center">Hi 👋, I'm Syed Aayan</h1>
-<h3 align="center">A Software Engineering Student from NUST</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=syedaayan1083-dotcom&label=Profile%20views&color=0e75b6&style=flat" alt="syedaayan1083-dotcom" /> </p>
+<!-- HERO -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=220&section=header&text=Syed%20Aayan&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Developer%20%7C%20Lifelong%20Learner&descAlignY=60&descSize=16" width="100%" alt="Syed Aayan profile banner" />
 
-- 🔭 I’m currently working on [healthcare-management-system-ver2](https://github.com/syedaayan1083-dotcom/healthcare-management-system-ver2)
+<a href="https://github.com/syedaayan1083-dotcom">
+  <img src="https://komarev.com/ghpvc/?username=syedaayan1083-dotcom&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
+</a>
+<a href="https://github.com/syedaayan1083-dotcom?tab=followers">
+  <img src="https://img.shields.io/github/followers/syedaayan1083-dotcom?style=for-the-badge&logo=github&color=0EA5E9&label=FOLLOWERS" alt="GitHub followers" />
+</a>
+<a href="https://github.com/syedaayan1083-dotcom?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-1D4ED8?style=for-the-badge&logo=github" alt="Explore repositories" />
+</a>
 
-- 🌱 I’m currently learning **Software Engineering**
+### `Building ideas. Writing code. Learning every day.`
 
-- 👯 I’m looking to collaborate on [HMS](https://github.com/syedaayan1083-dotcom/HMS)
+[About](#-about-me) · [Tech Stack](#-tech-stack) · [Projects](#-featured-projects) · [Analytics](#-github-analytics) · [Connect](#-lets-connect)
 
-- 🤝 I’m looking for help with [HMS](https://github.com/syedaayan1083-dotcom/HMS)
+</div>
 
-- 👨‍💻 All of my projects are available at [https://github.com/syedaayan1083-dotcom](https://github.com/syedaayan1083-dotcom)
+---
 
-- 💬 Ask me about **Full Stack Dev (Java Desktop Applications)**
+## 👨‍💻 About Me
 
-- 📫 How to reach me **syedaayan1083@gmail.com**
+Hey there! I'm **Syed Aayan**, a Software Engineering student at **NUST** with a passion for turning ideas into practical software.
 
-- ⚡ Fun fact **I am committed, hardworking and resilient.**
+- 🎓 Studying **Software Engineering** at NUST.
+- 💻 Interested in **full-stack development** and **Java desktop applications**.
+- 🏥 Currently working on a **Healthcare Management System**.
+- 🌱 Continuously learning, building, and improving my development skills.
+- 🤝 Open to collaboration, feedback, and meaningful projects.
+- ⚡ I believe consistency, curiosity, and resilience make great developers.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/syed-aayan-3a10a4349" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="syed-aayan-3a10a4349" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+## 🧰 Tech Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=syedaayan1083-dotcom&show_icons=true&locale=en&layout=compact" alt="syedaayan1083-dotcom" /></p>
+*Technologies and tools I've worked with or am exploring:*
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=syedaayan1083-dotcom&show_icons=true&locale=en" alt="syedaayan1083-dotcom" /></p>
+<div align="center">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=syedaayan1083-dotcom&" alt="syedaayan1083-dotcom" /></p>
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript" alt="C++, Java, Python and JavaScript" />
+
+**Web Development**
+
+<img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL and SQLite" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and Visual Studio Code" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/syedaayan1083-dotcom/healthcare-management-system-ver2">
+  <img src="https://gitshine.com/repo/syedaayan1083-dotcom/healthcare-management-system-ver2" width="48%" alt="Healthcare Management System project card" />
+</a>
+<a href="https://github.com/syedaayan1083-dotcom/HMS">
+  <img src="https://gitshine.com/repo/syedaayan1083-dotcom/HMS" width="48%" alt="HMS project card" />
+</a>
+
+</div>
+
+> Have a look through my repositories for more projects and experiments.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<!-- Yearly contribution graph, all-time contributions, streaks, stars and top languages -->
+<a href="https://gitshine.com/stats/syedaayan1083-dotcom">
+  <img src="https://gitshine.com/card/syedaayan1083-dotcom?theme=tokyonight" width="100%" alt="GitHub analytics: contributions, streaks, stars and languages" />
+</a>
+
+</div>
+
+---
+
+## 📈 Repository & Contribution Highlights
+
+<div align="center">
+
+<a href="https://github.com/syedaayan1083-dotcom?tab=repositories">
+  <img src="https://badges.pufler.dev/repos/syedaayan1083-dotcom?style=for-the-badge&color=2563EB" alt="Public repository count" />
+</a>
+<a href="https://github.com/syedaayan1083-dotcom">
+  <img src="https://img.shields.io/github/followers/syedaayan1083-dotcom?style=for-the-badge&logo=github&label=Followers&color=0EA5E9" alt="GitHub followers" />
+</a>
+<a href="https://github.com/syedaayan1083-dotcom?tab=repositories">
+  <img src="https://img.shields.io/github/stars/syedaayan1083-dotcom?style=for-the-badge&logo=github&label=Stars%20received&color=E3B341" alt="Stars received" />
+</a>
+
+<br/>
+
+<a href="https://gitshine.com/stats/syedaayan1083-dotcom">
+  <img src="https://gitshine.com/card/syedaayan1083-dotcom?layout=compact&theme=tokyonight" width="70%" alt="Compact contribution streak and recent activity" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/syed-aayan-3a10a4349">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:syedaayan1083@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/syedaayan1083-dotcom">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+### 💬 *“Great things are built one commit at a time.”*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" width="100%" alt="Footer banner" />
+
+</div>
